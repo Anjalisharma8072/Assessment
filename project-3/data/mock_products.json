@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "id": "SKU-1001",
+      "name": "Retro Runner Pro",
+      "sizes": ["7", "8", "9", "10", "11"],
+      "lastSale": 189.0,
+      "bid": 175.0,
+      "ask": 205.0,
+      "volume": 420
+    },
+    {
+      "id": "SKU-1002",
+      "name": "Court Classic Low",
+      "sizes": ["8", "9", "10"],
+      "lastSale": 142.5,
+      "bid": 130.0,
+      "ask": 155.0,
+      "volume": 880
+    },
+    {
+      "id": "SKU-1003",
+      "name": "Trail Grip XT",
+      "sizes": ["9", "10", "11", "12"],
+      "lastSale": 210.0,
+      "bid": 198.0,
+      "ask": 225.0,
+      "volume": 310
+    }
+  ]
+}
